@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY BACKGROUND */
+body {
+    background:
+        linear-gradient(
+            rgba(15, 12, 41, 0.75),
+            rgba(48, 43, 99, 0.75),
+            rgba(36, 36, 62, 0.75)
+        ),
+        #2D0054;
+    background-size: cover;
+    background-position: center;
+}
+
+/* CENTER */
+.page-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN CARD */
+.auth-box {
+    max-width: 900px;
+    width: 90%;
+        min-height: 480px; 
+    display: flex;
+    background: #2D0054;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 35px rgba(255, 0, 80, 0.25);
+        align-items: center;
+}
+
+/* LEFT IMAGE */
+.side-pic {
+    width: 50%;
+      height: 100%;
+    background: url("./images/Gemini_Generated_Image_vm6k2evm6k2evm6k.png") no-repeat center;
+    background-size: cover;
+    animation: slideIn 1.2s ease;
+}
+
+/* FORM BOX */
+.login-container {
+    width: 340px;
+    padding: 40px;
+    background: rgba(243, 220, 90, 0.85);
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    animation: slideIn 1.2s ease;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* INPUTS */
+.input-group {
+    position: relative;
+    margin: 25px 0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #aaa;
+    color: white;
+    outline: none;
+}
+
+.input-group label {
+    position: absolute;
+    left: 0;
+    top: 10px;
+    color: #aaa;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.input-group input:focus ~ label,
+.input-group input:valid ~ label {
+    top: -15px;
+    font-size: 12px;
+    color: #ff8a00;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #ff8a00, #e52e71);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* EXTRA */
+.login-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-link a {
+    color: #ff8a00;
+    text-decoration: none;
+}
+
+.sound {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ANIMATION */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .side-pic {
+        display: none;
+    }
+
+    .login-container {
+        width: 100%;
+    }
+}
